@@ -1,0 +1,9 @@
+<!doctype html>
+<title>Netnode starter</title>
+<nav>
+   <a href="/start/">Start</a>
+   <a href="/docs/">Docs</a>
+   <a href="/example/">Examples</a>
+   <a href="/download/">Download</a>
+   <a href="/community/">Community</a>
+</nav>
